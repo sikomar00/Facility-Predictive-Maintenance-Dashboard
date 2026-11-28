@@ -1,5 +1,6 @@
 """보고서 내보내기 — 독자별 섹션 골격의 PDF·Excel."""
 
+from pathlib import Path
 import io
 from datetime import datetime
 
@@ -53,6 +54,8 @@ KOREAN_TTF_CANDIDATES = [
     "/usr/share/fonts/nanum/NanumGothic.ttf",
     # 이 파일 옆에 폰트를 직접 두는 경우
     "NanumGothic.ttf", "malgun.ttf",
+    # 저장소에 함께 둔 폰트(OFL). 한글 폰트가 없는 서버(공개 배포)에서 쓴다
+    str(Path(__file__).resolve().parents[2] / "fonts" / "NanumGothic-Regular.ttf"),
 ]
 PDF_FONT_NAME = "KoreanBody"
 _pdf_font_cache = {}
