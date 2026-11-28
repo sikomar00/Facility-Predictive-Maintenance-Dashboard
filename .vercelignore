@@ -8,7 +8,9 @@ report/
 tests/
 tools/
 scripts/
-design/
+# 화면 색 토큰(src/theme.py가 읽음)만 남긴다.
+design/*
+!design/tokens.json
 models/
 .vscode/
 .github/
